@@ -1,0 +1,51 @@
+body {
+    background-color: rgb(179, 179, 180);
+}
+
+.valedUsersList {
+    padding-left: 10rem;
+    padding-right: 10rem;
+    margin-top: 3rem;
+}
+
+.boxUsers {
+    margin-top: .3rem;
+    background-color: rgb(78, 78, 78);
+    max-width: 950px;
+    display: flex;
+    justify-content: space-between;
+    padding: .9rem;
+    border-radius: 5px;
+    color: aliceblue;
+    box-shadow: 2px 2px 2px 2px rgb(0, 0, 0);
+
+}
+
+form {
+    background-color: rgb(78, 78, 78);
+    max-width: fit-content;
+    padding: 1rem;
+    display: flex;
+    gap: 1rem;
+    border-radius: 5px;
+    justify-content: space-between;
+    box-shadow: 2px 2px 2px 2px rgb(0, 0, 0);
+    margin-left: 11.5rem;
+    margin-right: 11.5rem;
+    flex-wrap: wrap;
+}
+
+input {
+    border-radius: 5px;
+    border-color: #ffffff;
+    background-color: rgb(78, 78, 78);
+    color: aliceblue;
+}
+
+::placeholder {
+    color: #ffffff;
+
+}
+span{
+    color: rgb(241, 160, 160);
+}
